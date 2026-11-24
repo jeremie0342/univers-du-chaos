@@ -42,15 +42,15 @@
 <circle clip-path="url(#zone)" cx="70.0" cy="101.7" r="4" fill="#b5532c"/>
 <circle clip-path="url(#zone)" cx="132.5" cy="136.5" r="4" fill="#b5532c"/>
 <circle clip-path="url(#zone)" cx="195.0" cy="161.9" r="4" fill="#b5532c"/>
-<circle clip-path="url(#zone)" cx="257.5" cy="231.7" r="4" fill="#b5532c"/>
-<circle clip-path="url(#zone)" cx="320.0" cy="282.6" r="4" fill="#b5532c"/>
+<circle clip-path="url(#zone)" cx="257.5" cy="231.6" r="4" fill="#b5532c"/>
+<circle clip-path="url(#zone)" cx="320.0" cy="282.5" r="4" fill="#b5532c"/>
 <circle clip-path="url(#zone)" cx="382.5" cy="312.7" r="4" fill="#b5532c"/>
 <circle clip-path="url(#zone)" cx="445.0" cy="320.4" r="4" fill="#b5532c"/>
 <circle clip-path="url(#zone)" cx="507.5" cy="331.1" r="4" fill="#b5532c"/>
 <circle clip-path="url(#zone)" cx="570.0" cy="339.6" r="4" fill="#b5532c"/>
 <rect x="584" y="55" width="14" height="4" fill="#b5532c"/>
 <text x="604" y="61" fill="#222">toutes les races</text>
-<polyline clip-path="url(#zone)" points="70.0,101.7 132.5,136.5 195.0,161.9 257.5,231.7 320.0,282.6 382.5,312.7 445.0,320.4 507.5,331.1 570.0,339.6" fill="none" stroke="#b5532c" stroke-width="2.2"/>
+<polyline clip-path="url(#zone)" points="70.0,101.7 132.5,136.5 195.0,161.9 257.5,231.6 320.0,282.5 382.5,312.7 445.0,320.4 507.5,331.1 570.0,339.6" fill="none" stroke="#b5532c" stroke-width="2.2"/>
 <rect x="584" y="75" width="14" height="4" fill="#b5532c"/>
 <text x="604" y="81" fill="#222"></text>
 <text x="320.0" y="428" text-anchor="middle" fill="#222">Abysse</text>
